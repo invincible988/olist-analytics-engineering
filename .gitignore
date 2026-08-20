@@ -1,0 +1,6 @@
+venv/
+data/
+*.csv
+olist_project/target/
+olist_project/dbt_packages/
+olist_project/logs/
