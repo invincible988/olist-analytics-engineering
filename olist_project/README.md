@@ -28,7 +28,7 @@ Automated data tests configured in `mart_orders.yml`:
 
 ---
 
-## 📊 Executive Dashboard & Key Findings
+## Executive Dashboard & Key Findings
 * **Total Revenue:** 13.6M BRL across 99,441 orders.
 * **Top Market:** São Paulo (`SP`) accounts for over 5.2M BRL (~38% of total revenue).
 * **Fulfillment:** 97.02% of all orders successfully reached `delivered` status.
